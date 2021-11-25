@@ -18,6 +18,8 @@ Could the site look better?
 
 * **Dislike / Report button** - If something is in the stumblingon index that should not be this will let users report it.  Requires a backend change to support dislikes and doing something about them.
 
+* **Heart animation** - Animate something when you click on the heart.  Similar to how Twitter's heart has a little confetti explosion.
+
 * Improve the usefulness of the like button or the likelihood of users to click "Like"
 
 * Improve the social aspect of the site.
@@ -42,4 +44,12 @@ More interesting metrics and graphs
 * **Stumble trend** - Calculate the trend of stumbles per hour over the past 10 days.  Requires a backend change to make this figure available.
 
 * **Sites metrics** - Show number of sites submitted and approved over the past 10 days.  Requires a backend change to make this figure available. 
+
+# Grand Ideas
+
+* Improve stumbles per hour metric
+* Incorporate a chat or social feature
+* Make stumbling more fun
+* Track which websites are liked more often
+* Use an algorithm to predict which websites people like.  Stumbling could be better than random.
 
