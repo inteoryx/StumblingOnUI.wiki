@@ -45,6 +45,12 @@ More interesting metrics and graphs
 
 * **Sites metrics** - Show number of sites submitted and approved over the past 10 days.  Requires a backend change to make this figure available. 
 
+# Testing
+* Automated test suite for the UI
+* Test suite runs on pushing something to the git project.
+* Test suite runs periodically to catch errors
+* Failures reported by email.
+
 # Grand Ideas
 
 * Improve stumbles per hour metric
