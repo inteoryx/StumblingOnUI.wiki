@@ -16,5 +16,6 @@ The React app uses the StumbleClient (another JavaScript file in this project) t
 # Step by step process
 
 1. Clone this repo
+2. Go to cloned repo directory
 2. npm install
-2. In the cloned directory run: npm start
+2. npm start
